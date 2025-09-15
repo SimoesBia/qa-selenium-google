@@ -1,0 +1,6 @@
+=== Selenium Test Report ===
+Data/Hora: 2025-09-08 22:46:02
+URL: https://www.google.com
+Esperado no título: Google
+Resultado: PASS
+Detalhe: Google
